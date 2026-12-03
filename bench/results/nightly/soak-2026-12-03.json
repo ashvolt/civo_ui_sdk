@@ -4,14 +4,14 @@
  "suite": "nightly",
  "environment": {
   "machine": "github-ubuntu-latest",
-  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
   "cores": 4,
   "memoryGb": 16,
-  "os": "linux 7.0.0-1019-azure",
+  "os": "linux 7.0.0-1020-azure",
   "browser": "Chromium 153.0.8010.12",
-  "node": "v22.23.4",
-  "commit": "832b1cf",
-  "date": "2026-11-16T09:48:34.263Z"
+  "node": "v22.23.5",
+  "commit": "980e659",
+  "date": "2026-12-03T00:30:14.461Z"
  },
  "renderers": [
   {
@@ -48,55 +48,55 @@
    "series": [
     {
      "minute": 0.01,
-     "heap": 3966608,
+     "heap": 3965048,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
      "expectedMounted": 43
     },
     {
-     "minute": 1.02,
-     "heap": 4414904,
+     "minute": 1.01,
+     "heap": 4412448,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
      "expectedMounted": 43
     },
     {
-     "minute": 2.02,
-     "heap": 4456252,
+     "minute": 2.01,
+     "heap": 4458824,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
      "expectedMounted": 43
     },
     {
-     "minute": 3.01,
-     "heap": 4517540,
+     "minute": 3,
+     "heap": 4515436,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
      "expectedMounted": 43
     },
     {
-     "minute": 4.01,
-     "heap": 4523980,
+     "minute": 4,
+     "heap": 4479316,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
      "expectedMounted": 43
     },
     {
-     "minute": 5,
-     "heap": 4441296,
+     "minute": 5.06,
+     "heap": 4488216,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
      "expectedMounted": 43
     },
     {
-     "minute": 6.06,
-     "heap": 4484112,
+     "minute": 6.05,
+     "heap": 4510560,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -104,7 +104,7 @@
     },
     {
      "minute": 7.05,
-     "heap": 4505916,
+     "heap": 4519012,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -112,15 +112,15 @@
     },
     {
      "minute": 8.05,
-     "heap": 4463212,
+     "heap": 4532700,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
      "expectedMounted": 43
     },
     {
-     "minute": 9.05,
-     "heap": 4499356,
+     "minute": 9.04,
+     "heap": 4532112,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -128,15 +128,15 @@
     },
     {
      "minute": 10.04,
-     "heap": 4518992,
+     "heap": 4533464,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
      "expectedMounted": 43
     },
     {
-     "minute": 11.04,
-     "heap": 4530684,
+     "minute": 11.03,
+     "heap": 4533512,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -144,7 +144,7 @@
     },
     {
      "minute": 12.03,
-     "heap": 4529340,
+     "heap": 4540608,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -152,7 +152,7 @@
     },
     {
      "minute": 13.03,
-     "heap": 4548648,
+     "heap": 4541336,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -160,7 +160,7 @@
     },
     {
      "minute": 14.03,
-     "heap": 4538084,
+     "heap": 4540392,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -168,7 +168,7 @@
     },
     {
      "minute": 15.02,
-     "heap": 4503340,
+     "heap": 4489088,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -176,7 +176,7 @@
     },
     {
      "minute": 16.02,
-     "heap": 4494336,
+     "heap": 4503568,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -184,7 +184,7 @@
     },
     {
      "minute": 17.01,
-     "heap": 4517688,
+     "heap": 4518012,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -192,7 +192,7 @@
     },
     {
      "minute": 18.01,
-     "heap": 4529748,
+     "heap": 4545936,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -200,7 +200,7 @@
     },
     {
      "minute": 19.01,
-     "heap": 4542464,
+     "heap": 4551760,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -208,7 +208,7 @@
     },
     {
      "minute": 20,
-     "heap": 4549444,
+     "heap": 4556836,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -216,7 +216,7 @@
     },
     {
      "minute": 21.06,
-     "heap": 4557788,
+     "heap": 4558496,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -224,7 +224,7 @@
     },
     {
      "minute": 22.05,
-     "heap": 4558460,
+     "heap": 4565940,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -232,15 +232,15 @@
     },
     {
      "minute": 23.05,
-     "heap": 4560824,
+     "heap": 4570376,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
      "expectedMounted": 43
     },
     {
-     "minute": 24.04,
-     "heap": 4572200,
+     "minute": 24.05,
+     "heap": 4567672,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -248,7 +248,7 @@
     },
     {
      "minute": 25.04,
-     "heap": 4561864,
+     "heap": 4570388,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -256,7 +256,7 @@
     },
     {
      "minute": 26.04,
-     "heap": 4575744,
+     "heap": 4571772,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -264,7 +264,7 @@
     },
     {
      "minute": 27.03,
-     "heap": 4574424,
+     "heap": 4563944,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -272,15 +272,15 @@
     },
     {
      "minute": 28.03,
-     "heap": 4560592,
+     "heap": 4576944,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
      "expectedMounted": 43
     },
     {
-     "minute": 29.02,
-     "heap": 4567744,
+     "minute": 29.03,
+     "heap": 4577980,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -288,7 +288,7 @@
     },
     {
      "minute": 30.02,
-     "heap": 4560748,
+     "heap": 4578004,
      "domNodes": 1078,
      "listeners": 6165,
      "mounted": 43,
@@ -305,187 +305,187 @@
    "series": [
     {
      "minute": 0.01,
-     "heap": 2740244,
+     "heap": 2741000,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 1.01,
-     "heap": 2805388,
+     "heap": 2806592,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 2.01,
-     "heap": 2846116,
+     "heap": 2850804,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 3,
-     "heap": 2873420,
+     "heap": 2870856,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 4.06,
-     "heap": 2828372,
+     "heap": 2832800,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 5.06,
-     "heap": 2829324,
+     "minute": 5.05,
+     "heap": 2835536,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 6.05,
-     "heap": 2853012,
+     "heap": 2827668,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 7.05,
-     "heap": 2839056,
+     "heap": 2839704,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 8.04,
-     "heap": 2857340,
+     "heap": 2858112,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 9.04,
-     "heap": 2857144,
+     "heap": 2854896,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 10.04,
-     "heap": 2858672,
+     "minute": 10.03,
+     "heap": 2860232,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 11.03,
-     "heap": 2851280,
+     "heap": 2854116,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 12.03,
-     "heap": 2861280,
+     "heap": 2859464,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 13.03,
-     "heap": 2862592,
+     "minute": 13.02,
+     "heap": 2867268,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 14.02,
-     "heap": 2868836,
+     "heap": 2868096,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 15.02,
-     "heap": 2867668,
+     "minute": 15.01,
+     "heap": 2869020,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 16.02,
-     "heap": 2872244,
+     "minute": 16.01,
+     "heap": 2864340,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 17.01,
-     "heap": 2854884,
+     "heap": 2854088,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 18.01,
-     "heap": 2874852,
+     "minute": 18,
+     "heap": 2868312,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 19,
-     "heap": 2864664,
+     "minute": 19.06,
+     "heap": 2878060,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 20,
-     "heap": 2868736,
+     "minute": 20.05,
+     "heap": 2868312,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 21.06,
-     "heap": 2844084,
+     "minute": 21.05,
+     "heap": 2875284,
      "domNodes": 981,
      "listeners": 14
     },
     {
      "minute": 22.05,
-     "heap": 2847364,
+     "heap": 2879740,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 23.05,
-     "heap": 2872224,
+     "minute": 23.04,
+     "heap": 2869344,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 24.05,
-     "heap": 2870312,
+     "minute": 24.04,
+     "heap": 2865684,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 25.04,
-     "heap": 2887752,
+     "minute": 25.03,
+     "heap": 2878600,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 26.04,
-     "heap": 2890348,
+     "minute": 26.03,
+     "heap": 2878316,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 27.04,
-     "heap": 2880224,
+     "minute": 27.03,
+     "heap": 2879132,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 28.03,
-     "heap": 2879208,
+     "minute": 28.02,
+     "heap": 2862724,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 29.03,
-     "heap": 2875928,
+     "minute": 29.02,
+     "heap": 2879132,
      "domNodes": 981,
      "listeners": 14
     },
     {
-     "minute": 30.03,
-     "heap": 2879556,
+     "minute": 30.01,
+     "heap": 2877932,
      "domNodes": 981,
      "listeners": 14
     }
@@ -506,181 +506,181 @@
     },
     {
      "minute": 1.01,
-     "heap": 4243108,
+     "heap": 4244628,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 2.01,
-     "heap": 4288608,
+     "heap": 4297592,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 3.01,
-     "heap": 4322000,
+     "heap": 4338392,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 4,
-     "heap": 4310644,
+     "heap": 4312832,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 5.06,
-     "heap": 4320992,
+     "heap": 4323444,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 6.05,
-     "heap": 4346132,
+     "heap": 4349976,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 7.05,
-     "heap": 4364356,
+     "heap": 4368012,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 8.05,
-     "heap": 4375236,
+     "minute": 8.04,
+     "heap": 4366404,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 9.04,
-     "heap": 4371428,
+     "heap": 4376300,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 10.04,
-     "heap": 4380072,
+     "minute": 10.03,
+     "heap": 4379632,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 11.03,
-     "heap": 4386912,
+     "heap": 4384224,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 12.03,
-     "heap": 4396180,
+     "minute": 12.02,
+     "heap": 4395124,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 13.02,
-     "heap": 4412264,
+     "heap": 4413960,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 14.02,
-     "heap": 4431084,
+     "minute": 14.01,
+     "heap": 4432164,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 15.02,
-     "heap": 4432412,
+     "minute": 15.01,
+     "heap": 4434560,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 16.01,
-     "heap": 4438956,
+     "minute": 16,
+     "heap": 4447772,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 17.01,
-     "heap": 4439672,
+     "minute": 17.06,
+     "heap": 4438916,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 18,
-     "heap": 4432320,
+     "minute": 18.05,
+     "heap": 4430516,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 19.06,
-     "heap": 4432252,
+     "minute": 19.05,
+     "heap": 4436976,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 20.05,
-     "heap": 4431892,
+     "heap": 4434564,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 21.05,
-     "heap": 4433276,
+     "minute": 21.04,
+     "heap": 4438720,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 22.04,
-     "heap": 4434120,
+     "heap": 4438844,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 23.04,
-     "heap": 4434376,
+     "heap": 4440448,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 24.04,
-     "heap": 4437984,
+     "minute": 24.03,
+     "heap": 4443236,
      "domNodes": 983,
      "listeners": 159
     },
     {
      "minute": 25.03,
-     "heap": 4437984,
+     "heap": 4443248,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 26.03,
-     "heap": 4437984,
+     "minute": 26.02,
+     "heap": 4443248,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 27.03,
-     "heap": 4437984,
+     "minute": 27.02,
+     "heap": 4443248,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 28.02,
-     "heap": 4444316,
+     "minute": 28.01,
+     "heap": 4437940,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 29.02,
-     "heap": 4441836,
+     "minute": 29.01,
+     "heap": 4456700,
      "domNodes": 983,
      "listeners": 159
     },
     {
-     "minute": 30.02,
-     "heap": 4438496,
+     "minute": 30.01,
+     "heap": 4445212,
      "domNodes": 983,
      "listeners": 159
     }
